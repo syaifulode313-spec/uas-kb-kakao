@@ -3,7 +3,7 @@
 Proyek individu mata kuliah Kecerdasan Buatan. Sistem membandingkan dua model (MobileNetV2 dan SVM) untuk mengenali penyakit buah kakao dari foto, lalu menggabungkan hasil MobileNetV2 dengan gejala dari pengguna melalui aturan forward chaining dan certainty factor.
 
 ## Data
-Dataset Cacao Diseases di Kaggle (pembuat zaldyjr), lisensi CC BY-SA 4.0. Cari dengan nama itu di Kaggle. Gambar tidak diunggah ke repositori ini.
+Dataset Cacao Diseases di Kaggle (pembuat zaldyjr), lisensi CC BY-SA 4.0. Cari dengan nama itu di Kaggle. Gambar tidak diunggah ke repositori ini. Link Google Drive Dataset Cacao Diseases: https://drive.google.com/drive/folders/1OKzZqfGAn6WUfzKJeyv2Jx90KYgAVIGL?usp=sharing
 
 ## Isi repositori
 - UAS_KB_Kakao.ipynb: seluruh kode (pembagian data, SVM, MobileNetV2, validasi silang, aturan, aplikasi Gradio)
