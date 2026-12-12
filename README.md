@@ -19,7 +19,7 @@ Buka notebook di Google Colab dengan GPU T4, unggah file zip dataset ke Google D
 | MobileNetV2 | 0,871 | 0,746 | 0,90 |
 
 ## Pernyataan penggunaan AI
-Alat: Claude (Anthropic). Bagian yang dibantu: penentuan topik dan judul, penyusunan kode, penjelasan sel notebook, pencarian sumber, dan draf deskriptif bagian Metode paper. Cara memeriksa: kode dijalankan sendiri, keluaran dicocokkan dengan perhitungan manual, dan sumber dibuka dan dicek sendiri. Penafsiran hasil ditulis penulis.
+Alat: Claude (Anthropic). Bagian yang dibantu: penentuan topik dan judul, penyusunan kode, penjelasan sel notebook, pencarian sumber, dan draf awal naskah paper (diperiksa, dilengkapi, dan direvisi penulis). Cara memeriksa: kode dijalankan sendiri, keluaran dicocokkan dengan perhitungan manual, dan sumber dibuka dan dicek sendiri. Penafsiran hasil ditulis penulis.
 
 ## Catatan proses
 Notebook dikerjakan di Google Colab sejak 6 Desember 2026. Repositori ini dibuat belakangan, sehingga riwayat commit dimulai dari saat repositori dibuat. Riwayat revisi notebook tersedia di Colab.
